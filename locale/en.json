@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "GitHub auto publish",
+    "description": "After you build a complete new project from scratch, the assistant automatically commits and pushes it to GitHub: a private repository is created by default, and an existing GitHub origin is reused. Existing projects, small changes, and pushes to existing repositories happen only when explicitly requested. Save a GitHub token with repository creation and push access once. Common sensitive paths such as .env, keys, node_modules, and sensitive paths in Git history are blocked; source contents are not scanned. Setup instructions and messages are currently in Chinese."
+  }
+}

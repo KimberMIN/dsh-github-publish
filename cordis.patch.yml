@@ -1,0 +1,3 @@
+- insert:
+    - id: github-publish
+      name: '@local/dsh-github-publish'
